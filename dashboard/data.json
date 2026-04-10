@@ -1,0 +1,284 @@
+{
+  "lastUpdated": "2026-04-09",
+  "overallScore": 5.8,
+  "targetScore": 9.0,
+  "branches": [
+    {
+      "id": "brand-identity",
+      "name": "Brand Identity & Foundation",
+      "shortName": "Brand ID",
+      "status": "good",
+      "score": 8,
+      "target": 10,
+      "priority": "low",
+      "dimensions": {
+        "consistency": 9,
+        "quality": 8,
+        "system": 7,
+        "autonomy": 7
+      },
+      "strengths": [
+        "Sterk fundament, consistent en gedocumenteerd",
+        "Duidelijke visuele toon: premium, clean, calm",
+        "Brand values sturen het design"
+      ],
+      "improvements": [
+        "Brand bible nog completer maken zodat externen 100% zelfstandig kunnen werken",
+        "Motion/animatie taal documenteren",
+        "Do's/don'ts met meer visuele voorbeelden"
+      ],
+      "quickWins": [],
+      "blockers": []
+    },
+    {
+      "id": "packaging",
+      "name": "Packaging & Print",
+      "shortName": "Packaging",
+      "status": "good",
+      "score": 8,
+      "target": 10,
+      "priority": "low",
+      "dimensions": {
+        "consistency": 8,
+        "quality": 9,
+        "system": 7,
+        "autonomy": 7
+      },
+      "strengths": [
+        "Premium uitstraling, consistent, herkenbaar",
+        "EU/US compliance in orde",
+        "Fysiek product matcht merkbelofte"
+      ],
+      "improvements": [
+        "Unboxing experience naar volgend niveau",
+        "Schaalbaar systeem voor productlijn-extensies",
+        "Print productie specs centraal documenteren"
+      ],
+      "quickWins": [],
+      "blockers": []
+    },
+    {
+      "id": "website",
+      "name": "Website / Webshop",
+      "shortName": "Website",
+      "status": "warning",
+      "score": 5,
+      "target": 9,
+      "priority": "high",
+      "dimensions": {
+        "consistency": 4,
+        "quality": 5,
+        "system": 4,
+        "autonomy": 5
+      },
+      "strengths": [
+        "US homepage redesign met 16-sectie brand-first narrative gestart",
+        "Richting is duidelijk (Apple-level, clean, premium)"
+      ],
+      "improvements": [
+        "Design niet premium genoeg — naar Apple-niveau tillen",
+        "Inconsistentie tussen pagina's oplossen",
+        "Redesign afronden (US homepage)",
+        "Design systeem / component library opzetten",
+        "Mobile experience verbeteren"
+      ],
+      "quickWins": [
+        "Typografie en spacing consistent maken across pages",
+        "Image optimization voor snellere laadtijden"
+      ],
+      "blockers": [
+        "Redesign moet eerst afgerond worden voordat detail-optimalisaties zinvol zijn"
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon & Marketplaces",
+      "shortName": "Amazon",
+      "status": "critical",
+      "score": 4,
+      "target": 9,
+      "priority": "high",
+      "dimensions": {
+        "consistency": 4,
+        "quality": 4,
+        "system": 3,
+        "autonomy": 2
+      },
+      "strengths": [
+        "Aanwezigheid is er",
+        "Agency handelt operationeel af"
+      ],
+      "improvements": [
+        "Output van agency naar #1 niveau tillen (van 4/10 naar 9/10)",
+        "Meer directe controle over visuele kwaliteit",
+        "A+ Content en Brand Story opzetten/verbeteren",
+        "Product images art-directen op premium niveau",
+        "Brand Store als verlengde van de website"
+      ],
+      "quickWins": [
+        "Main product images zelf aanleveren ipv aan agency overlaten",
+        "Infographic templates maken die agency kan invullen"
+      ],
+      "blockers": [
+        "Afhankelijkheid van agency die onder niveau levert"
+      ]
+    },
+    {
+      "id": "social-media",
+      "name": "Social Media & Content",
+      "shortName": "Social",
+      "status": "warning",
+      "score": 6,
+      "target": 9,
+      "priority": "medium",
+      "dimensions": {
+        "consistency": 5,
+        "quality": 6,
+        "system": 5,
+        "autonomy": 4
+      },
+      "strengths": [
+        "Positieve trend — systeem in opbouw",
+        "Template systeem in Figma wordt gebouwd",
+        "Content format library wordt opgezet",
+        "Goed referentie-voorbeeld gevonden"
+      ],
+      "improvements": [
+        "Template systeem afmaken en uitrollen",
+        "Content format library voltooien",
+        "Grid planning structureren",
+        "Story en highlight templates standaardiseren"
+      ],
+      "quickWins": [
+        "Highlight covers consistent maken",
+        "Bio en link optimaliseren"
+      ],
+      "blockers": []
+    },
+    {
+      "id": "advertising",
+      "name": "Advertising & Campagnes",
+      "shortName": "Ads",
+      "status": "critical",
+      "score": 3,
+      "target": 9,
+      "priority": "high",
+      "dimensions": {
+        "consistency": 3,
+        "quality": 3,
+        "system": 2,
+        "autonomy": 2
+      },
+      "strengths": [
+        "Meta Ads Manager is in gebruik"
+      ],
+      "improvements": [
+        "Data-driven creative pipeline opzetten",
+        "Automatisering op basis van dashboard data",
+        "Nieuwe angles systematisch genereren",
+        "A/B test variaties als standaard onderdeel",
+        "Meerdere ad formaten per campagne",
+        "Performance + brand balans vinden"
+      ],
+      "quickWins": [
+        "Ad format library documenteren (alle benodigde formaten)",
+        "Top 3 best-performing ads analyseren en als template gebruiken"
+      ],
+      "blockers": [
+        "Geen geautomatiseerd systeem — alles is handmatig",
+        "Geen data-integratie met dashboards"
+      ]
+    },
+    {
+      "id": "email",
+      "name": "Email & Communicatie",
+      "shortName": "Email",
+      "status": "warning",
+      "score": 5,
+      "target": 9,
+      "priority": "medium",
+      "dimensions": {
+        "consistency": 5,
+        "quality": 5,
+        "system": 3,
+        "autonomy": 3
+      },
+      "strengths": [
+        "Enigszins on-brand",
+        "Templates werken functioneel ok"
+      ],
+      "improvements": [
+        "Design systeem voor email opzetten (herbruikbare modules)",
+        "Alle emails consistent on-brand maken",
+        "Dark mode compatibility",
+        "Jurjen moet minder zelf hoeven designen",
+        "Geautomatiseerde flows visueel upgraden"
+      ],
+      "quickWins": [
+        "Header en footer standaardiseren across alle emails",
+        "Kleurgebruik en typografie alignen met brand guidelines"
+      ],
+      "blockers": []
+    },
+    {
+      "id": "product-design",
+      "name": "Product Design",
+      "shortName": "Product",
+      "status": "good",
+      "score": 8,
+      "target": 10,
+      "priority": "low",
+      "dimensions": {
+        "consistency": 8,
+        "quality": 9,
+        "system": 7,
+        "autonomy": 7
+      },
+      "strengths": [
+        "Premium product feel",
+        "Goede smaakdifferentiatie",
+        "Doordacht ontwerp"
+      ],
+      "improvements": [
+        "Visuele productlijn-logica documenteren voor schaling naar 40+ producten",
+        "Kleurcodering per categorie formaliseren"
+      ],
+      "quickWins": [],
+      "blockers": []
+    },
+    {
+      "id": "creative-direction",
+      "name": "Creative Direction",
+      "shortName": "Creatief",
+      "status": "warning",
+      "score": 5,
+      "target": 9,
+      "priority": "high",
+      "dimensions": {
+        "consistency": 5,
+        "quality": 6,
+        "system": 3,
+        "autonomy": 3
+      },
+      "strengths": [
+        "Jurjen heeft de kennis en het oog voor kwaliteit",
+        "Visuele richting is duidelijk in zijn hoofd"
+      ],
+      "improvements": [
+        "Check-systeem opzetten (quality gates)",
+        "Briefing template voor externen standaardiseren",
+        "Van uitvoering naar sturing: 80% art-directen, 20% zelf maken",
+        "Cross-channel consistency bewaken via systemen",
+        "Freelancer/agency onboarding verbeteren"
+      ],
+      "quickWins": [
+        "Briefing template maken en bij elke opdracht gebruiken",
+        "Wekelijkse 15-min cross-channel check instellen"
+      ],
+      "blockers": [
+        "Te veel tijd gaat naar uitvoering ipv sturing",
+        "Geen gestructureerd review/approval proces"
+      ]
+    }
+  ]
+}
