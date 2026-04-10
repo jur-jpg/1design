@@ -1,7 +1,91 @@
 {
-  "lastUpdated": "2026-04-09",
+  "lastUpdated": "2026-04-10",
   "overallScore": 5.8,
   "targetScore": 9.0,
+  "history": [
+    { "date": "2026-04-09", "score": 5.8 }
+  ],
+  "phases": [
+    {
+      "id": 0,
+      "name": "Foundation",
+      "short": "Fase 0",
+      "description": "Creative Direction systemen activeren — alles daarna leunt hierop",
+      "tone": "navy"
+    },
+    {
+      "id": 1,
+      "name": "Fires",
+      "short": "Fase 1",
+      "description": "Kritieke takken eerst — Amazon en Ads uit het rood tillen",
+      "tone": "critical"
+    },
+    {
+      "id": 2,
+      "name": "Afmaken",
+      "short": "Fase 2",
+      "description": "Lopende trajecten voltooien — website redesign en social templates",
+      "tone": "warning"
+    },
+    {
+      "id": 3,
+      "name": "Systemen",
+      "short": "Fase 3",
+      "description": "Automatisering en schaalbaarheid — email systeem en ad pipeline",
+      "tone": "navy"
+    },
+    {
+      "id": 4,
+      "name": "Onderhoud",
+      "short": "Fase 4",
+      "description": "De sterke takken naar 10 — polish, schalen, bewaken",
+      "tone": "good"
+    }
+  ],
+  "weeklyChecks": [
+    {
+      "id": "wc-email",
+      "title": "Email: zijn verstuurde emails deze week on-brand?",
+      "what": "Loop inbox door op nieuwe automated/manual emails. Header, footer, typografie, CTA-stijl: consistent met brand guidelines?",
+      "branch": "email"
+    },
+    {
+      "id": "wc-amazon-images",
+      "title": "Amazon beelden: top-5 SKUs nog actueel en op niveau?",
+      "what": "Check main image + infographics + A+ Content van je 5 best-lopende producten. Niets verouderd, niets van agency dat onder de Apple test zakt.",
+      "branch": "marketplaces"
+    },
+    {
+      "id": "wc-website-visuals",
+      "title": "Website: image sliders en hero's up to date?",
+      "what": "Homepage sliders, category hero's, product pagina visuals. Geen gebroken beelden, geen verouderde campagne-visuals die er nog hangen.",
+      "branch": "website"
+    },
+    {
+      "id": "wc-social-grid",
+      "title": "Social: laatste 7 posts consistent?",
+      "what": "Open Instagram grid, kijk naar laatste 9 tiles. Voelt het als 1 verhaal? Alles binnen template systeem? Zet anders terug.",
+      "branch": "social-media"
+    },
+    {
+      "id": "wc-cross-channel",
+      "title": "Cross-channel: voelt het als 1 merk?",
+      "what": "Zet 1 beeld van elk kanaal naast elkaar (website, Amazon, social, email, ad). Drift ergens? Noteer en fix.",
+      "branch": "creative-direction"
+    },
+    {
+      "id": "wc-externen-briefings",
+      "title": "Externen: briefings via template deze week?",
+      "what": "Heb je freelancers of agency aangestuurd zonder briefing template te gebruiken? Dat is de #1 bron van drift — fix het retroactief als het zo is.",
+      "branch": "creative-direction"
+    },
+    {
+      "id": "wc-ads-in-rotation",
+      "title": "Ads in rotatie: alles door de quality gate?",
+      "what": "Draaien er creatives die niet door de ad checklist zijn? Pause ze of accepteer dat ze de merkwaarde drukken. Geen grijze zone.",
+      "branch": "advertising"
+    }
+  ],
   "branches": [
     {
       "id": "brand-identity",
@@ -11,24 +95,54 @@
       "score": 8,
       "target": 10,
       "priority": "low",
-      "dimensions": {
-        "consistency": 9,
-        "quality": 8,
-        "system": 7,
-        "autonomy": 7
-      },
+      "dimensions": { "consistency": 9, "quality": 8, "system": 7, "autonomy": 7 },
       "strengths": [
         "Sterk fundament, consistent en gedocumenteerd",
         "Duidelijke visuele toon: premium, clean, calm",
         "Brand values sturen het design"
       ],
       "improvements": [
-        "Brand bible nog completer maken zodat externen 100% zelfstandig kunnen werken",
+        "Brand bible completer maken voor externen",
         "Motion/animatie taal documenteren",
         "Do's/don'ts met meer visuele voorbeelden"
       ],
       "quickWins": [],
-      "blockers": []
+      "blockers": [],
+      "history": [{ "date": "2026-04-09", "score": 8 }],
+      "actionItems": [
+        {
+          "id": "brand-bible-external-ready",
+          "title": "Brand bible naar 'externen 100% zelfstandig' niveau tillen",
+          "phase": 4,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Een freelancer kan van 0 naar on-brand output zonder vragen te stellen"
+        },
+        {
+          "id": "brand-motion-language",
+          "title": "Motion- en animatietaal documenteren",
+          "phase": 4,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Easing, duration, timing en principes staan op papier — geldt voor web, social, ads"
+        },
+        {
+          "id": "brand-dos-donts-visual",
+          "title": "Do's en don'ts uitbreiden met visuele voorbeelden",
+          "phase": 4,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Per regel een 'zo wel / zo niet' visual die twijfel onmogelijk maakt"
+        },
+        {
+          "id": "brand-bible-link-briefings",
+          "title": "Brand bible automatisch linken vanuit elke externe briefing",
+          "phase": 0,
+          "effort": "S",
+          "type": "system",
+          "outcome": "Externe kan nooit meer zeggen 'ik wist niet waar de guidelines stonden'"
+        }
+      ]
     },
     {
       "id": "packaging",
@@ -38,12 +152,7 @@
       "score": 8,
       "target": 10,
       "priority": "low",
-      "dimensions": {
-        "consistency": 8,
-        "quality": 9,
-        "system": 7,
-        "autonomy": 7
-      },
+      "dimensions": { "consistency": 8, "quality": 9, "system": 7, "autonomy": 7 },
       "strengths": [
         "Premium uitstraling, consistent, herkenbaar",
         "EU/US compliance in orde",
@@ -55,7 +164,42 @@
         "Print productie specs centraal documenteren"
       ],
       "quickWins": [],
-      "blockers": []
+      "blockers": [],
+      "history": [{ "date": "2026-04-09", "score": 8 }],
+      "actionItems": [
+        {
+          "id": "pack-unboxing-upgrade",
+          "title": "Unboxing experience redesign — shareable niveau",
+          "phase": 4,
+          "effort": "L",
+          "type": "self",
+          "outcome": "Mensen pakken het uit en willen het spontaan op social zetten"
+        },
+        {
+          "id": "pack-scalable-system",
+          "title": "Schaalbaar packaging systeem voor productlijn-extensies",
+          "phase": 4,
+          "effort": "L",
+          "type": "system",
+          "outcome": "Nieuwe SKU launch kost uren, geen dagen — template + variabelen gedefinieerd"
+        },
+        {
+          "id": "pack-print-specs",
+          "title": "Print productie specs centraal documenteren",
+          "phase": 4,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Drukker krijgt 1 PDF met alles — CMYK, bleed, dielines, materialen per SKU"
+        },
+        {
+          "id": "pack-materials-research",
+          "title": "Materiaal- en afwerking research voor next-gen packaging",
+          "phase": 4,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Shortlist van opties die het premium-gevoel nóg een tand hoger tillen"
+        }
+      ]
     },
     {
       "id": "website",
@@ -65,62 +209,194 @@
       "score": 5,
       "target": 9,
       "priority": "high",
-      "dimensions": {
-        "consistency": 4,
-        "quality": 5,
-        "system": 4,
-        "autonomy": 5
-      },
+      "dimensions": { "consistency": 4, "quality": 5, "system": 4, "autonomy": 5 },
       "strengths": [
-        "US homepage redesign met 16-sectie brand-first narrative gestart",
-        "Richting is duidelijk (Apple-level, clean, premium)"
+        "US homepage redesign gestart (16-sectie narrative)",
+        "Richting is duidelijk: Apple-level, clean, premium"
       ],
       "improvements": [
-        "Design niet premium genoeg — naar Apple-niveau tillen",
+        "Design naar Apple-niveau tillen",
         "Inconsistentie tussen pagina's oplossen",
-        "Redesign afronden (US homepage)",
+        "Redesign afronden",
         "Design systeem / component library opzetten",
         "Mobile experience verbeteren"
       ],
       "quickWins": [
-        "Typografie en spacing consistent maken across pages",
-        "Image optimization voor snellere laadtijden"
+        { "title": "Typografie en spacing consistent maken", "effort": "low", "impact": "high", "priority": 1 },
+        { "title": "Image optimization voor laadtijden", "effort": "low", "impact": "medium", "priority": 2 }
       ],
-      "blockers": [
-        "Redesign moet eerst afgerond worden voordat detail-optimalisaties zinvol zijn"
+      "blockers": ["Redesign moet eerst af voordat detail-optimalisaties zinvol zijn"],
+      "history": [{ "date": "2026-04-09", "score": 5 }],
+      "actionItems": [
+        {
+          "id": "web-homepage-redesign-finish",
+          "title": "US homepage redesign afronden — 16-sectie brand-first narrative",
+          "phase": 2,
+          "effort": "L",
+          "type": "self",
+          "outcome": "Homepage live, doorloopt de Apple test, mobile net zo goed als desktop"
+        },
+        {
+          "id": "web-component-library",
+          "title": "Design systeem / component library opzetten in Figma",
+          "phase": 2,
+          "effort": "L",
+          "type": "system",
+          "outcome": "Nieuwe pagina's bouwen uit componenten ipv from scratch — drift is onmogelijk"
+        },
+        {
+          "id": "web-typo-spacing-consistency",
+          "title": "Typografie en spacing consistent maken across alle pagina's",
+          "phase": 2,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Elke pagina gebruikt dezelfde type scale, dezelfde spacing ritme"
+        },
+        {
+          "id": "web-image-optimization",
+          "title": "Image optimization pass — alle images WebP, < 200kb",
+          "phase": 2,
+          "effort": "S",
+          "type": "delegate",
+          "outcome": "Laadtijd < 2s op elke pagina, Lighthouse > 90"
+        },
+        {
+          "id": "web-mobile-audit",
+          "title": "Mobile audit op top 10 meest bezochte pagina's",
+          "phase": 2,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Elk issue genoteerd en gepriortiseerd, top-3 fixes doorgevoerd"
+        },
+        {
+          "id": "web-design-tokens",
+          "title": "Design tokens in code syncen met Figma",
+          "phase": 3,
+          "effort": "M",
+          "type": "system",
+          "outcome": "Kleur/spacing/type wijziging in Figma → automatisch in code"
+        },
+        {
+          "id": "web-apple-test-launch-gate",
+          "title": "Apple test als launch gate voor elke nieuwe pagina",
+          "phase": 0,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Niets gaat live als je het niet zelf op apple.com zou zetten"
+        }
       ]
     },
     {
-      "id": "amazon",
-      "name": "Amazon & Marketplaces",
-      "shortName": "Amazon",
+      "id": "marketplaces",
+      "name": "Marketplaces",
+      "shortName": "Marketplaces",
       "status": "critical",
       "score": 4,
       "target": 9,
       "priority": "high",
-      "dimensions": {
-        "consistency": 4,
-        "quality": 4,
-        "system": 3,
-        "autonomy": 2
-      },
+      "dimensions": { "consistency": 4, "quality": 4, "system": 3, "autonomy": 2 },
       "strengths": [
-        "Aanwezigheid is er",
+        "Aanwezigheid op meerdere platformen",
         "Agency handelt operationeel af"
       ],
       "improvements": [
-        "Output van agency naar #1 niveau tillen (van 4/10 naar 9/10)",
-        "Meer directe controle over visuele kwaliteit",
-        "A+ Content en Brand Story opzetten/verbeteren",
-        "Product images art-directen op premium niveau",
-        "Brand Store als verlengde van de website"
+        "Visuele kwaliteit naar #1 over alle platformen",
+        "Meer directe controle over output",
+        "Cross-platform consistentie waarborgen"
       ],
       "quickWins": [
-        "Main product images zelf aanleveren ipv aan agency overlaten",
-        "Infographic templates maken die agency kan invullen"
+        { "title": "Main product images zelf aanleveren", "effort": "medium", "impact": "high", "priority": 1 },
+        { "title": "Infographic templates maken voor agency", "effort": "medium", "impact": "high", "priority": 2 }
       ],
-      "blockers": [
-        "Afhankelijkheid van agency die onder niveau levert"
+      "blockers": ["Afhankelijkheid van agency die onder niveau levert"],
+      "history": [{ "date": "2026-04-09", "score": 4 }],
+      "subBranches": [
+        {
+          "id": "amazon",
+          "name": "Amazon",
+          "score": 4,
+          "target": 9,
+          "status": "critical",
+          "dimensions": { "consistency": 4, "quality": 4, "system": 3, "autonomy": 2 },
+          "details": [
+            "Agency doet het — output is 4/10",
+            "Main images, infographics, A+ Content onder niveau",
+            "Brand Store niet ingericht als merkervaring",
+            "Geen art-direction op product images"
+          ],
+          "quickWins": [
+            "Main product images zelf aanleveren",
+            "A+ Content templates ontwerpen"
+          ]
+        },
+        {
+          "id": "bolcom",
+          "name": "Bol.com",
+          "score": 3,
+          "target": 9,
+          "status": "critical",
+          "dimensions": { "consistency": 3, "quality": 3, "system": 2, "autonomy": 2 },
+          "details": [
+            "Minder aandacht dan Amazon door US-focus",
+            "Content niet geoptimaliseerd voor Bol-platform",
+            "Geen Brand Store equivalent",
+            "Product images niet platform-specifiek"
+          ],
+          "quickWins": [
+            "Amazon templates hergebruiken voor Bol",
+            "Platform-specifieke image specs documenteren"
+          ]
+        }
+      ],
+      "actionItems": [
+        {
+          "id": "mp-main-images-inhouse",
+          "title": "Main product images zelf shooten/renderen — weg bij agency",
+          "phase": 1,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Elk hoofdbeeld is door jou art-directed, niveau matcht de productclass"
+        },
+        {
+          "id": "mp-infographic-template-system",
+          "title": "Infographic template systeem bouwen — agency vult in",
+          "phase": 1,
+          "effort": "M",
+          "type": "system",
+          "outcome": "Agency kan niet meer off-brand zijn, want template geeft geen ruimte"
+        },
+        {
+          "id": "mp-aplus-content-top5",
+          "title": "A+ Content redesign voor top-5 SKUs",
+          "phase": 1,
+          "effort": "L",
+          "type": "self",
+          "outcome": "Merkverhaal aanwezig, niet alleen product specs — bezoek blijft langer"
+        },
+        {
+          "id": "mp-brand-store-redesign",
+          "title": "Amazon Brand Store redesign als verlengde van website",
+          "phase": 1,
+          "effort": "L",
+          "type": "delegate",
+          "outcome": "Een bezoeker herkent het meteen als Clearly, zelfde narrative als web"
+        },
+        {
+          "id": "mp-agency-briefing-rewrite",
+          "title": "Agency briefing herschrijven — brand bible + Apple test ingebakken",
+          "phase": 1,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Agency kan niet meer zeggen 'we wisten niet wat je wou'"
+        },
+        {
+          "id": "mp-cross-platform-system",
+          "title": "Cross-platform consistency systeem (Amazon + Bol)",
+          "phase": 3,
+          "effort": "M",
+          "type": "system",
+          "outcome": "Asset van Amazon is binnen uren te repurposen voor Bol zonder kwaliteitsverlies"
+        }
       ]
     },
     {
@@ -131,16 +407,11 @@
       "score": 6,
       "target": 9,
       "priority": "medium",
-      "dimensions": {
-        "consistency": 5,
-        "quality": 6,
-        "system": 5,
-        "autonomy": 4
-      },
+      "dimensions": { "consistency": 5, "quality": 6, "system": 5, "autonomy": 4 },
       "strengths": [
         "Positieve trend — systeem in opbouw",
         "Template systeem in Figma wordt gebouwd",
-        "Content format library wordt opgezet",
+        "Content format library in opbouw",
         "Goed referentie-voorbeeld gevonden"
       ],
       "improvements": [
@@ -150,10 +421,61 @@
         "Story en highlight templates standaardiseren"
       ],
       "quickWins": [
-        "Highlight covers consistent maken",
-        "Bio en link optimaliseren"
+        { "title": "Highlight covers consistent maken", "effort": "low", "impact": "medium", "priority": 1 },
+        { "title": "Bio en link-in-bio optimaliseren", "effort": "low", "impact": "low", "priority": 3 }
       ],
-      "blockers": []
+      "blockers": [],
+      "history": [{ "date": "2026-04-09", "score": 6 }],
+      "actionItems": [
+        {
+          "id": "soc-template-system-ship",
+          "title": "Template systeem in Figma afmaken en uitrollen",
+          "phase": 2,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Elke nieuwe post begint vanuit een template, geen blank canvas meer"
+        },
+        {
+          "id": "soc-format-library",
+          "title": "Content format library voltooien — alle 6-8 formats gedefinieerd",
+          "phase": 2,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Per content type een scherp format: educatie, testimonial, product, lifestyle, etc"
+        },
+        {
+          "id": "soc-highlight-covers",
+          "title": "Instagram highlight cover set standaardiseren",
+          "phase": 2,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Profile ziet er 'finished' uit — 1 visuele taal over alle highlights"
+        },
+        {
+          "id": "soc-story-templates",
+          "title": "Story templates voor 3 contentpijlers (Standard, Truth, Life)",
+          "phase": 2,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Stories maken is een invul-oefening, geen design-oefening"
+        },
+        {
+          "id": "soc-bio-linkinbio",
+          "title": "Bio en link-in-bio optimaliseren",
+          "phase": 2,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Bezoeker snapt binnen 3 seconden wie Clearly is en waar je klikt"
+        },
+        {
+          "id": "soc-grid-planner",
+          "title": "Grid planning tool / template",
+          "phase": 3,
+          "effort": "M",
+          "type": "system",
+          "outcome": "Je ziet een maand vooruit hoe het grid eruit ziet — drift kan niet ontstaan"
+        }
+      ]
     },
     {
       "id": "advertising",
@@ -163,30 +485,73 @@
       "score": 3,
       "target": 9,
       "priority": "high",
-      "dimensions": {
-        "consistency": 3,
-        "quality": 3,
-        "system": 2,
-        "autonomy": 2
-      },
-      "strengths": [
-        "Meta Ads Manager is in gebruik"
-      ],
+      "dimensions": { "consistency": 3, "quality": 3, "system": 2, "autonomy": 2 },
+      "strengths": ["Meta Ads Manager is in gebruik"],
       "improvements": [
         "Data-driven creative pipeline opzetten",
         "Automatisering op basis van dashboard data",
         "Nieuwe angles systematisch genereren",
-        "A/B test variaties als standaard onderdeel",
-        "Meerdere ad formaten per campagne",
-        "Performance + brand balans vinden"
+        "A/B test variaties als standaard",
+        "Meerdere ad formaten per campagne"
       ],
       "quickWins": [
-        "Ad format library documenteren (alle benodigde formaten)",
-        "Top 3 best-performing ads analyseren en als template gebruiken"
+        { "title": "Ad format library documenteren", "effort": "low", "impact": "medium", "priority": 1 },
+        { "title": "Top 3 best-performing ads analyseren als template", "effort": "low", "impact": "high", "priority": 1 }
       ],
       "blockers": [
         "Geen geautomatiseerd systeem — alles is handmatig",
         "Geen data-integratie met dashboards"
+      ],
+      "history": [{ "date": "2026-04-09", "score": 3 }],
+      "actionItems": [
+        {
+          "id": "ads-top3-pattern",
+          "title": "Top 3 best-performing ads analyseren — patroon documenteren",
+          "phase": 1,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Je weet WAAROM ze werken en kan dat bewust herhalen, niet gokken"
+        },
+        {
+          "id": "ads-format-library",
+          "title": "Ad format library — alle benodigde formaten per campaign",
+          "phase": 1,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Geen ad meer die 'ontbreekt voor Instagram story' — library is de checklist"
+        },
+        {
+          "id": "ads-ab-framework",
+          "title": "A/B test framework opzetten — minimaal 2 variaties per launch",
+          "phase": 1,
+          "effort": "M",
+          "type": "system",
+          "outcome": "A/B testen is een default, geen opt-in meer"
+        },
+        {
+          "id": "ads-data-driven-pipeline",
+          "title": "Data-driven creative pipeline bouwen — dashboard → brief",
+          "phase": 3,
+          "effort": "L",
+          "type": "system",
+          "outcome": "Performance data genereert automatisch nieuwe angles en brief-suggesties"
+        },
+        {
+          "id": "ads-performance-rotation",
+          "title": "Performance-based rotation van creatives",
+          "phase": 3,
+          "effort": "L",
+          "type": "system",
+          "outcome": "Underperformers draaien automatisch uit, winners worden gerepliceerd"
+        },
+        {
+          "id": "ads-automated-resize",
+          "title": "Automated resize naar alle formaten via Figma MCP",
+          "phase": 3,
+          "effort": "M",
+          "type": "system",
+          "outcome": "1 design → 10 formaten in seconden, geen handwerk meer"
+        }
       ]
     },
     {
@@ -197,28 +562,71 @@
       "score": 5,
       "target": 9,
       "priority": "medium",
-      "dimensions": {
-        "consistency": 5,
-        "quality": 5,
-        "system": 3,
-        "autonomy": 3
-      },
-      "strengths": [
-        "Enigszins on-brand",
-        "Templates werken functioneel ok"
-      ],
+      "dimensions": { "consistency": 5, "quality": 5, "system": 3, "autonomy": 3 },
+      "strengths": ["Enigszins on-brand", "Templates werken functioneel"],
       "improvements": [
-        "Design systeem voor email opzetten (herbruikbare modules)",
+        "Design systeem voor email opzetten",
         "Alle emails consistent on-brand maken",
         "Dark mode compatibility",
-        "Jurjen moet minder zelf hoeven designen",
+        "Minder handmatig design werk nodig",
         "Geautomatiseerde flows visueel upgraden"
       ],
       "quickWins": [
-        "Header en footer standaardiseren across alle emails",
-        "Kleurgebruik en typografie alignen met brand guidelines"
+        { "title": "Header en footer standaardiseren", "effort": "low", "impact": "high", "priority": 1 },
+        { "title": "Kleur en typografie alignen met brand guidelines", "effort": "low", "impact": "medium", "priority": 2 }
       ],
-      "blockers": []
+      "blockers": [],
+      "history": [{ "date": "2026-04-09", "score": 5 }],
+      "actionItems": [
+        {
+          "id": "email-header-footer-standard",
+          "title": "Header en footer standaardiseren across alle emails",
+          "phase": 2,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Elke email opent en sluit identiek — herkenning vanaf byline"
+        },
+        {
+          "id": "email-brand-alignment",
+          "title": "Kleur, typografie en spacing alignen met brand guidelines",
+          "phase": 2,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Geen enkele email wijkt af van brand bible"
+        },
+        {
+          "id": "email-module-system",
+          "title": "Modulair email design systeem opzetten",
+          "phase": 3,
+          "effort": "L",
+          "type": "system",
+          "outcome": "Nieuwe email = modules aan elkaar klikken, niet from scratch ontwerpen"
+        },
+        {
+          "id": "email-figma-components",
+          "title": "Herbruikbare email componenten in Figma",
+          "phase": 3,
+          "effort": "M",
+          "type": "system",
+          "outcome": "Component library matcht 1-op-1 met ESP modules"
+        },
+        {
+          "id": "email-dark-mode",
+          "title": "Dark mode compatibility testen en fixen",
+          "phase": 3,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Elke template getest in Gmail/Apple Mail light én dark"
+        },
+        {
+          "id": "email-flows-upgrade",
+          "title": "Automated flows visueel upgraden (order, welcome, abandoned)",
+          "phase": 3,
+          "effort": "L",
+          "type": "delegate",
+          "outcome": "Transactional en lifecycle emails voelen even premium als de nieuwsbrief"
+        }
+      ]
     },
     {
       "id": "product-design",
@@ -228,23 +636,45 @@
       "score": 8,
       "target": 10,
       "priority": "low",
-      "dimensions": {
-        "consistency": 8,
-        "quality": 9,
-        "system": 7,
-        "autonomy": 7
-      },
+      "dimensions": { "consistency": 8, "quality": 9, "system": 7, "autonomy": 7 },
       "strengths": [
         "Premium product feel",
         "Goede smaakdifferentiatie",
         "Doordacht ontwerp"
       ],
       "improvements": [
-        "Visuele productlijn-logica documenteren voor schaling naar 40+ producten",
+        "Productlijn-logica documenteren voor 40+ producten",
         "Kleurcodering per categorie formaliseren"
       ],
       "quickWins": [],
-      "blockers": []
+      "blockers": [],
+      "history": [{ "date": "2026-04-09", "score": 8 }],
+      "actionItems": [
+        {
+          "id": "prod-line-logic",
+          "title": "Productlijn-logica documenteren voor schaling naar 40+ SKUs",
+          "phase": 4,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Nieuwe SKU past automatisch in het systeem — geen one-offs meer"
+        },
+        {
+          "id": "prod-category-colors",
+          "title": "Kleurcodering per categorie formaliseren",
+          "phase": 4,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Shopper ziet in 1 oogopslag aan welke categorie een SKU hoort"
+        },
+        {
+          "id": "prod-category-visual-language",
+          "title": "Categorie-systeem visual language uitwerken",
+          "phase": 4,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Naast kleur ook iconografie, compositie, signalen per categorie"
+        }
+      ]
     },
     {
       "id": "creative-direction",
@@ -254,30 +684,84 @@
       "score": 5,
       "target": 9,
       "priority": "high",
-      "dimensions": {
-        "consistency": 5,
-        "quality": 6,
-        "system": 3,
-        "autonomy": 3
-      },
+      "dimensions": { "consistency": 5, "quality": 6, "system": 3, "autonomy": 3 },
       "strengths": [
-        "Jurjen heeft de kennis en het oog voor kwaliteit",
-        "Visuele richting is duidelijk in zijn hoofd"
+        "Jurjen heeft kennis en oog voor kwaliteit",
+        "Visuele richting is duidelijk"
       ],
       "improvements": [
         "Check-systeem opzetten (quality gates)",
-        "Briefing template voor externen standaardiseren",
-        "Van uitvoering naar sturing: 80% art-directen, 20% zelf maken",
-        "Cross-channel consistency bewaken via systemen",
+        "Briefing template standaardiseren",
+        "Van uitvoering naar sturing: 80/20",
+        "Cross-channel consistency via systemen",
         "Freelancer/agency onboarding verbeteren"
       ],
       "quickWins": [
-        "Briefing template maken en bij elke opdracht gebruiken",
-        "Wekelijkse 15-min cross-channel check instellen"
+        { "title": "Briefing template maken en bij elke opdracht gebruiken", "effort": "low", "impact": "high", "priority": 1 },
+        { "title": "Wekelijkse 15-min cross-channel check", "effort": "low", "impact": "high", "priority": 1 }
       ],
       "blockers": [
         "Te veel tijd gaat naar uitvoering ipv sturing",
         "Geen gestructureerd review/approval proces"
+      ],
+      "history": [{ "date": "2026-04-09", "score": 5 }],
+      "actionItems": [
+        {
+          "id": "cd-briefing-template-live",
+          "title": "Briefing template in gebruik nemen bij ELKE externe opdracht",
+          "phase": 0,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Geen opdracht meer zonder briefing — drift stopt aan de bron"
+        },
+        {
+          "id": "cd-quality-gate-live",
+          "title": "Quality gate proces activeren — niets live zonder checklist",
+          "phase": 0,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Elke deliverable loopt door de relevante kanaal-checklist vóór launch"
+        },
+        {
+          "id": "cd-weekly-check-calendar",
+          "title": "Wekelijkse 15-min cross-channel check in agenda zetten",
+          "phase": 0,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Elke maandag 15 min blok — niet negotiable, staat vast"
+        },
+        {
+          "id": "cd-freelancer-onboarding",
+          "title": "Freelancer/agency onboarding document schrijven",
+          "phase": 0,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Nieuwe extern is binnen 1 uur op niveau door onboarding-pack"
+        },
+        {
+          "id": "cd-escalation-process",
+          "title": "Escalatie-proces: wat gebeurt als iets niet door de gate komt",
+          "phase": 0,
+          "effort": "S",
+          "type": "self",
+          "outcome": "Helder terug-sturen met specifieke feedback + revisie-loop"
+        },
+        {
+          "id": "cd-monthly-audit",
+          "title": "Maandelijkse 30-min audit op kalender",
+          "phase": 4,
+          "effort": "S",
+          "type": "self",
+          "outcome": "1e maandag van de maand: website + Amazon + cross-channel review"
+        },
+        {
+          "id": "cd-quarterly-framework",
+          "title": "Kwartaal brand audit framework",
+          "phase": 4,
+          "effort": "M",
+          "type": "self",
+          "outcome": "Per Q een volledige doorloop met de checklists, scores geüpdatet"
+        }
       ]
     }
   ]

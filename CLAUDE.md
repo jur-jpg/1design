@@ -29,7 +29,22 @@ Brand Identity · Packaging & Print · Website/Webshop · Amazon & Marketplaces 
 
 ## Dashboard-web
 
-`dashboard-web/` is een symlink naar `~/Projects/clearly-design-dashboard` — dat is een aparte Vercel-repo die `dashboard/data.json` visualiseert. Wijzigingen in `data.json` hier zijn de bron; de webapp leest die. Werk aan de webapp gebeurt in die andere repo, niet hier.
+`dashboard-web/` is een symlink naar `~/Projects/clearly-design-dashboard` — een aparte Vercel-repo die de data visualiseert.
+
+**Bron van waarheid** = `dashboard-web/app/data.json` (in de webapp repo). Dat is wat écht rendert en wat het rijkere schema heeft (phases, weeklyChecks, actionItems per branch, subBranches, history).
+
+`dashboard/data.json` hier is een **mirror** voor offline/strategische referentie. Wijzigingen gaan eerst naar de webapp file, dan wordt de mirror gesynct:
+
+```
+cp ../clearly-design-dashboard/app/data.json dashboard/data.json
+```
+
+Werk aan de webapp code (components, styling, routing) gebeurt in de andere repo. Data-wijzigingen kunnen vanuit beide repos, mits je de mirror synchroon houdt.
+
+### Schema extensies (sinds 2026-04-10)
+- **`phases`** — 5 fases voor het action plan: Foundation → Fires → Afmaken → Systemen → Onderhoud
+- **`weeklyChecks`** — array van wekelijkse checks die bovenin de dashboard als reminder verschijnen
+- **`actionItems`** per branch — concrete, afvinkbare items met `phase`, `effort` (S/M/L), `type` (self/delegate/system), `outcome`. Elke item heeft een stabiele `id` voor localStorage persistence. Status, deadline en owner horen NIET in dit schema — die leven in Notion (bedrijfs-tool).
 
 ## Wat NIET in dit project hoort
 
